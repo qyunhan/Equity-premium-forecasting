@@ -121,4 +121,4 @@ Cached forecasts are included for the 1-lag baseline. The 4-lag specification ne
 
 ## Team
 
-Built for a school project, part of a 4 men team
+Built as an NUS group project (EC4308) by a four-person team.
